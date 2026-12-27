@@ -1,0 +1,10 @@
+{
+  "name": "Antigravity Launcher",
+  "short_name": "Antigravity",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10131b",
+  "theme_color": "#10131b",
+  "description": "Ярлык для официального Google Antigravity"
+}
