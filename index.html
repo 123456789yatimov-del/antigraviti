@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131b">
+  <meta name="description" content="Быстрый запуск официального Google Antigravity.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <title>Antigravity — запуск</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:#10131b;color:#f4f6fb;font:16px system-ui,sans-serif;display:grid;place-items:center;padding:24px}
+    main{width:min(100%,460px);background:#191f2b;border:1px solid #30394a;border-radius:22px;padding:28px}
+    h1{font-size:28px;margin:0 0 10px}p{color:#b8c1d1;line-height:1.55}
+    a{display:block;text-align:center;text-decoration:none;background:#d8e4ff;color:#111827;font-weight:700;padding:16px;border-radius:13px;margin:22px 0}
+    small{color:#929daf;line-height:1.5;display:block}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Antigravity</h1>
+    <p>Открой официальный Google Antigravity в браузере Android. Войди в свой Google-аккаунт и выбери облачный режим Remote Agents, если он доступен.</p>
+    <a href="https://antigravity.google/" target="_blank" rel="noopener">Открыть Antigravity</a>
+    <small>Это ярлык для официального сервиса, а не копия Antigravity. Он не обходит региональные ограничения и требования к аккаунту. Для работы облачных Remote Agents компьютер и Termux не нужны, если функция доступна твоему аккаунту.</small>
+  </main>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+    }
+  </script>
+</body>
+</html>
